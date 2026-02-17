@@ -1,15 +1,13 @@
 <idea-plugin>
-    <id>org.jetbrains.plugins.compose.template</id>
-    <name>Compose Template Example</name>
-    <vendor url="https://www.yourcompany.com">YourCompany</vendor>
+    <id>com.neoutils.compose.plugin</id>
+    <name>Compose Plugin</name>
+    <vendor url="https://neoutils.com">NeoUtils</vendor>
 
     <depends>com.intellij.modules.compose</depends>
 
-    <resource-bundle>messages.ComposeTemplateBundle</resource-bundle>
-
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="org.jetbrains.plugins.template.toolWindow.ComposeSamplesToolWindowFactory"
+        <toolWindow factoryClass="org.jetbrains.plugins.template.toolWindow.HelloWorldToolWindowFactory"
                     icon="org.jetbrains.plugins.template.ComposeIcons.ComposeToolWindow"
-                    id="ComposeSamples"/>
+                    id="HelloWorld"/>
     </extensions>
 </idea-plugin>
